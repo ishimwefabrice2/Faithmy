@@ -1,6 +1,6 @@
 import React from 'react';
 import { Message, MessageSender } from '../types';
-import BookIcon from './icons/BookIcon';
+import UsersIcon from './icons/UsersIcon';
 
 interface MessageBubbleProps {
   message?: Message;
@@ -10,7 +10,7 @@ interface MessageBubbleProps {
 const LoadingBubble: React.FC = () => (
   <div className="flex justify-start items-center mb-4">
     <div className="w-10 h-10 rounded-full bg-slate-700 flex-shrink-0 flex items-center justify-center mr-3">
-        <BookIcon />
+        <UsersIcon />
     </div>
     <div className="bg-white rounded-lg p-3 shadow-sm">
       <div className="flex items-center space-x-1">
@@ -40,7 +40,7 @@ const MessageBubble: React.FC<MessageBubbleProps> = ({ message, isLoading }) => 
     <div className={`flex items-end mb-4 ${containerClasses}`}>
        {!isUser && (
          <div className="w-10 h-10 rounded-full bg-slate-700 flex-shrink-0 flex items-center justify-center mr-3">
-             <BookIcon />
+             <UsersIcon />
          </div>
        )}
        <div
