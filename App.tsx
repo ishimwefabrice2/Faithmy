@@ -1,4 +1,3 @@
-
 import React, { useState, useEffect, useCallback } from 'react';
 import { Message, MessageSender } from './types';
 import { sendMessageToAI } from './services/geminiService';
@@ -58,11 +57,7 @@ const App: React.FC = () => {
   };
 
   return (
-    <div className="flex flex-col h-screen bg-green-50 font-sans antialiased">
-        <div 
-            className="absolute top-0 left-0 w-full h-full bg-cover bg-center opacity-10" 
-            style={{backgroundImage: "url('https://picsum.photos/seed/rwanda/1920/1080')"}}
-        ></div>
+    <div className="flex flex-col h-screen bg-slate-100 font-sans antialiased">
         <div className="relative flex flex-col h-full z-10">
             <ChatHeader />
             <MessageList messages={messages} isLoading={isLoading} />
